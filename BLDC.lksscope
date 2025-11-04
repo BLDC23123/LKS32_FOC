@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<lksscope appVersion="v1.4.2">
+    <params>
+        <param name="linkType" value="1"/>
+        <param name="jClock" value="1000000"/>
+        <param name="uClock" value="1000000"/>
+        <param name="commPort" value="COM11"/>
+        <param name="commBaud" value="115200"/>
+        <param name="bleName" value=""/>
+        <param name="localIP" value=""/>
+        <param name="localPort" value=""/>
+        <param name="remoteIP" value=""/>
+        <param name="remotePort" value=""/>
+        <param name="rttAddr" value="20000000"/>
+        <param name="rttFreq" value="16000"/>
+        <param name="sampleInterval" value="10"/>
+        <param name="uiInterval" value="50"/>
+        <param name="maxPoint" value="100"/>
+        <param name="checkAxf" value="1"/>
+    </params>
+    <layouts>
+        <param name="geometry" value="AdnQywADAAD///h/AAAAnAAAAAAAAASs///6lwAAAar///yHAAAC4wAAAAECAAAAB4D///iAAAAAu/////8AAASr"/>
+        <param name="state" value="AAAA/wAAAAD9AAAAAgAAAAAAAAGJAAADf/wCAAAAAvsAAAAIepdT41v8gioBAAAAUgAAAcAAAAAAAAAAAPwAAAIWAAABuwAAAAAA////+gAAAAACAAAAAvsAAAAIW/xRZVPYkc8BAAAAAP////8AAAAAAAAAAPsAAAAKgepbmk5JU9iRzwEAAAAA/////wAAAAAAAAAAAAAAAQAABfMAAAN//AIAAAAH+wAAAAwAUgBUAFRUfU7kiEwAAAAAAP////8AAAAAAAAAAPsAAAAKAFIAVABUZXBjbgAAAAAA/////wAAAAAAAAAA+wAAAAZbxFtYVmgAAAAAAP////8AAAAAAAAAAPsAAAAIj9CITGXlX9cAAAAAAP////8AAAAAAAAAAPwAAABOAAADhQAAAAAA/////AEAAAAC+wAAAAZm8n6/ADABAAAByQAABAcAAAAAAAAAAPsAAAAGZXBQPAAwAQAABdQAAAGsAAAAAAAAAAD7AAAACGVwY25mPnk6AQAAAFIAAAN/AAAAAAAAAAD7AAAACHU1Zzpjp1I2AAAAAAD/////AAAArAD///8AAAeAAAADiAAAAAQAAAAEAAAACAAAAAj8AAAAAQAAAAIAAAADAAAADgB0AG8AbwBsAEIAYQByAQAAAAD/////AAAAAAAAAAAAAAASAHQAbwBvAGwAQgBhAHIAXwAyAQAAAMT/////AAAAAAAAAAAAAAAWAHQAbwBvAGwAQgBhAHIATABvAGcAbwEAAAJG/////wAAAAAAAAAA"/>
+    </layouts>
+    <tabs curPage="0">
+        <tab checked="1" title="标签页0" geometry="AdnQywADAAAAAAAAAAAAAAAABYgAAANVAAAAAAAAAAD//////////wAAAAEAAAAAB4AAAAAAAAAAAAAABYgAAANV" state="AAAA/wAAAAD9AAAAAgAAAAEAAAXtAAAA1vwCAAAAA/sAAAAIj9CITGXlX9cAAAAAAP////8AAABdAP////sAAAAMAFIAVABUVH1O5IhMAAAAAAD/////AAAAygD////7AAAACgBSAFQAVGVwY24AAAAAAP////8AAAEPAP///wAAAAMAAAWJAAADVvwBAAAAAfwAAAAAAAAFiQAAAGYA/////AEAAAAC+wAAAAZm8n6/ADABAAAAAAAABYkAAABmAP////sAAAAGZXBQPAAwAAAAAAAAAAVZAAAAZgD///8AAAWJAAAAAAAAAAQAAAAEAAAACAAAAAj8AAAAAA=="/>
+    </tabs>
+    <forms>
+        <form type="0" title="Form"/>
+        <form type="1" title="自定义变量" lv-width="150,100,100,100,100,100,100,100,100,100"/>
+        <form type="13" title="寄存器变量" chip="" lv-width="150,100,100,100,100,100,100,100,100,100"/>
+        <form type="2" title="代码变量" lv-width="178,165,100,100,320,100,100,204,100,100" mapFile="./Objects/lks32AT086.axf"/>
+        <form type="3" title="运行日志" visible="0" floating="0" page="0"/>
+        <form encode="GBK" type="4" sync2File="0" title="RTT命令行" visible="0" floating="0" syncFilePath="" page="0" checkTStamp="0"/>
+        <form type="5" min="-500" scatterStyle="1" trigValue="0" title="RTT数据" max="500" trigType="0" trigName="" visible="0" xTag="0" lineStyle="1" floating="0" xCount="1000" page="0" autoRange="1" subMode="0" scrollType="0"/>
+        <form type="12" title="电机控制" visible="0" floating="0" page="-1" lv-width="150,100,100,100,100">
+            <var upper="100" name="" lower="0" step="1" desc="速度设定"/>
+            <var upper="100" name="" lower="0" step="1" desc="电流设定"/>
+            <var upper="100" name="" lower="0" step="1" desc="功率设定"/>
+            <var upper="1" name="" lower="0" step="1" desc="电机启停"/>
+        </form>
+        <form type="6" title="Form" visible="0" floating="0" page="-1"/>
+        <form type="7" title="数值0" visible="0" floating="0" lv-hidden="" page="0" lv-width="150,150,100,100,100,60,100,100,120,100,100,100"/>
+        <form subMode="0" scrollType="0" trigValue="0" filterType="1" refName="" lineStyle="1" page="0" trigType="0" visible="1" refValue="0" scatterStyle="1" xCount="1" trigName="" xTag="0" refType="0" min="-500" title="曲线0" max="500" floating="0" type="8" autoRange="1">
+            <var color="#ff0000" name="Hall_Count" desc="Hall_Count" subPlot="0"/>
+            <var color="#00ff00" name="Hall_Speed" desc="Hall_Speed" subPlot="1"/>
+            <var color="#00ffff" name="txData" desc="txData" subPlot="2"/>
+            <var color="#ff00ff" name="wid" desc="wid" subPlot="1"/>
+        </form>
+    </forms>
+</lksscope>

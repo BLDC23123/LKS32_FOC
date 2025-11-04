@@ -1,0 +1,196 @@
+version: "4.1"
+name: BLDC
+type: ARM
+deviceName: null
+packDir: null
+srcDirs: []
+virtualFolder:
+  name: <virtual_root>
+  files: []
+  folders:
+    - name: Source
+      files:
+        - path: Source/main.c
+        - path: Source/delay.c
+        - path: Source/hardware_init.c
+        - path: Source/interrupt.c
+      folders: []
+    - name: SEGGER_RTT
+      files:
+        - path: SEGGER_RTT/rtt_debug.h
+        - path: SEGGER_RTT/SEGGER_RTT.c
+        - path: SEGGER_RTT/SEGGER_RTT.h
+        - path: SEGGER_RTT/SEGGER_RTT_Conf.h
+        - path: SEGGER_RTT/SEGGER_RTT_printf.c
+      folders: []
+    - name: Periph_drivers
+      files:
+        - path: lks32mc08x_periph_driver/Source/lks32mc08x_adc.c
+        - path: lks32mc08x_periph_driver/Source/lks32mc08x_can.c
+        - path: lks32mc08x_periph_driver/Source/lks32mc08x_cmp.c
+        - path: lks32mc08x_periph_driver/Source/lks32mc08x_dac.c
+        - path: lks32mc08x_periph_driver/Source/lks32mc08x_DMA.c
+        - path: lks32mc08x_periph_driver/Source/lks32mc08x_dsp.c
+        - path: lks32mc08x_periph_driver/Source/lks32mc08x_exti.c
+        - path: lks32mc08x_periph_driver/Source/lks32MC08x_Flash.c
+        - path: lks32mc08x_periph_driver/Source/lks32mc08x_gpio.c
+        - path: lks32mc08x_periph_driver/Source/lks32mc08x_hall.c
+        - path: lks32mc08x_periph_driver/Source/lks32mc08x_i2c.c
+        - path: lks32mc08x_periph_driver/Source/lks32mc08x_iwdg.c
+        - path: lks32mc08x_periph_driver/Source/lks32mc08x_MCPWM.c
+        - path: lks32mc08x_periph_driver/Source/lks32mc08x_opa.c
+        - path: lks32mc08x_periph_driver/Source/lks32mc08x_spi.c
+        - path: lks32mc08x_periph_driver/Source/lks32mc08x_sys.c
+        - path: lks32mc08x_periph_driver/Source/lks32mc08x_tim.c
+        - path: lks32mc08x_periph_driver/Source/lks32mc08x_tmp.c
+        - path: lks32mc08x_periph_driver/Source/lks32mc08x_uart.c
+        - path: lks32mc08x_periph_driver/Source/lks32mc08x_nvr.lib
+        - path: lks32mc08x_periph_driver/Source/startup_lks32mc08x.s
+      folders: []
+    - name: App
+      files:
+        - path: Application/MultiTimer.c
+      folders: []
+    - name: ::CMSIS
+      files: []
+      folders: []
+dependenceList: []
+outDir: build
+miscInfo:
+  uid: a5234b2f529427fd3534d5fe9555a478
+targets:
+  lks32mc08x_StdPeriph:
+    cppPreprocessAttrs:
+      defineList: []
+      incList:
+        - Include
+        - SEGGER_RTT
+        - lks32mc08x_periph_driver/Include
+        - Application
+        - .cmsis/include
+        - RTE/_lks32mc08x_StdPeriph
+      libList: []
+    excludeList: []
+    toolchain: AC6
+    toolchainConfigMap:
+      AC6:
+        archExtensions: ""
+        cpuType: Cortex-M0
+        floatingPointHardware: none
+        options:
+          version: 3
+          afterBuildTasks: []
+          asm-compiler:
+            $use: asm-auto
+            misc-controls: ""
+          beforeBuildTasks: []
+          c/cpp-compiler:
+            language-c: c11
+            language-cpp: c++11
+            link-time-optimization: false
+            one-elf-section-per-function: true
+            optimization: level-0
+            short-enums#wchar: true
+            warnings: ac5-like-warnings
+          global:
+            output-debug-info: enable
+            use-microLIB: false
+          linker:
+            $outputTaskExcludes:
+              - .bin
+            misc-controls: --diag_suppress=L6329
+            output-format: elf
+            ro-base: "0x00000000"
+            rw-base: "0x20000000"
+            xo-base: ""
+        scatterFilePath: ""
+        storageLayout:
+          RAM:
+            - id: 1
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 2
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 3
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 1
+              isChecked: true
+              mem:
+                size: "0x2000"
+                startAddr: "0x20000000"
+              noInit: false
+              tag: IRAM
+            - id: 2
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: IRAM
+          ROM:
+            - id: 1
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 2
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 3
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 1
+              isChecked: true
+              isStartup: true
+              mem:
+                size: "0x10000"
+                startAddr: "0x0"
+              tag: IROM
+            - id: 2
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: IROM
+        useCustomScatterFile: false
+    uploadConfigMap:
+      JLink:
+        baseAddr: ""
+        bin: ""
+        cpuInfo:
+          cpuName: "null"
+          vendor: "null"
+        otherCmds: ""
+        proType: 1
+        speed: 8000
+      OpenOCD:
+        baseAddr: "0x08000000"
+        bin: ""
+        interface: cmsis-dap
+        target: stm32g0x
+    uploader: OpenOCD
